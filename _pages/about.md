@@ -96,7 +96,11 @@ latest_posts:
   <ul class="spark-news">
     <li class="is-big">
       <span class="spark-news-date">December 2026</span>
-      Two web agent papers accepted to ICLR 2027: <a href="https://webmix-hyper.github.io/" target="_blank" rel="noopener">Don't Retrain, Remix</a> and <a href="https://web-teach-kd.github.io/" target="_blank" rel="noopener">Blackbox Teacher Distillation</a>! <a href="https://dora-explore.github.io/" target="_blank" rel="noopener">DORA Explorer</a> was also accepted to EACL 2027.
+      Two web agent papers accepted to ICLR 2027: <a href="https://webmix-hyper.github.io/" target="_blank" rel="noopener">Don't Retrain, Remix</a> and <a href="https://web-teach-kd.github.io/" target="_blank" rel="noopener">Blackbox Teacher Distillation</a>!
+    </li>
+    <li class="is-big">
+      <span class="spark-news-date">December 2026</span>
+      <a href="https://dora-explore.github.io/" target="_blank" rel="noopener">DORA Explorer</a> has been accepted to EACL 2027!
     </li>
     <li class="is-big">
       <span class="spark-news-date">October 2026</span>
