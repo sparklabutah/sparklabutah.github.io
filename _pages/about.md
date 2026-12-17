@@ -95,6 +95,10 @@ latest_posts:
   <h2 class="spark-section-title" id="news">News</h2>
   <ul class="spark-news">
     <li class="is-big">
+      <span class="spark-news-date">December 2026</span>
+      Two web agent papers accepted to ICLR 2027: <a href="https://webmix-hyper.github.io/" target="_blank" rel="noopener">Don't Retrain, Remix</a> and <a href="https://web-teach-kd.github.io/" target="_blank" rel="noopener">Blackbox Teacher Distillation</a>! <a href="https://dora-explore.github.io/" target="_blank" rel="noopener">DORA Explorer</a> was also accepted to EACL 2027.
+    </li>
+    <li class="is-big">
       <span class="spark-news-date">October 2026</span>
       <a href="https://arxiv.org/abs/2607.01225" target="_blank" rel="noopener">LCIL</a>, imitation learning from suboptimal demonstrations with language critiques, was accepted to two CoRL 2026 workshops: <a href="https://workshop.oopsie-data.com/" target="_blank" rel="noopener">Oops, I Erred</a> and <a href="https://sites.google.com/view/lfcworkshopcorl2026/home" target="_blank" rel="noopener">Learning from Corrections and Interventions</a>.
     </li>

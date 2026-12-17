@@ -36,14 +36,14 @@ papers:
     themes: [embodied]
 
   - title: "Teaching Agents in their Own Style: Blackbox Teacher Distillation for Web Agents"
-    venue: Preprint 2026
+    venue: ICLR 2027
     image: webkd.jpg
     link: https://web-teach-kd.github.io/
     authors: ["Md Farhan Ishmam", "Kenneth Marino"]
     themes: [computer-use]
 
   - title: "Don't Retrain, Remix: Adaptation of Web Agents using Mixture Hypernetworks"
-    venue: Preprint 2026
+    venue: ICLR 2027
     image: webmix.png
     link: https://webmix-hyper.github.io/
     authors: ["Md Farhan Ishmam", "Minh Pham-Dinh", "Kenneth Marino"]
@@ -89,7 +89,7 @@ papers:
     themes: [embodied, nlp]
 
   - title: "DORA Explorer: Improving the Exploration Ability of LLMs Without Training"
-    venue: Preprint 2026
+    venue: EACL 2027
     image: DORA.png
     link: https://dora-explore.github.io/
     authors: ["Priya Gurjar", "Md Farhan Ishmam", "Kenneth Marino"]
