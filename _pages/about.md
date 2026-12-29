@@ -164,6 +164,8 @@ latest_posts:
   <div class="spark-gallery">
     <button class="spark-gallery-btn is-prev" type="button" aria-label="Previous photo"><i class="fas fa-chevron-left"></i></button>
     <div class="spark-gallery-track" tabindex="0" aria-label="Photos from the lab">
+      <img src="{{ '/assets/img/sparklab/lab-selfie.jpg' | relative_url }}" width="2048" height="1536" alt="SPARK Lab members taking a group selfie in the lab" loading="lazy">
+      <img src="{{ '/assets/img/sparklab/lab-selfie-2.jpg' | relative_url }}" width="2048" height="1536" alt="SPARK Lab members taking a group selfie" loading="lazy">
       <img src="{{ '/assets/img/sparklab/pi-whiteboard.jpg' | relative_url }}" width="1600" height="1200" alt="Prof. Kenneth Marino at a whiteboard sketching a SPARK Lab architecture next to a mobile robot" loading="lazy">
       <img src="{{ '/assets/img/sparklab/teleop.gif' | relative_url }}" width="400" height="624" alt="A lab member teleoperating robot arms with a VR headset" loading="lazy">
       <img src="{{ '/assets/img/sparklab/hello-robot.jpg' | relative_url }}" width="900" height="1200" alt="Two Hello Robot Stretch mobile manipulators in the lab" loading="lazy">
